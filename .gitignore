@@ -1,0 +1,8 @@
+.DS_Store
+.obsidian/
+欢迎.md
+node_modules/
+dist/
+.env
+.env.*
+*.log
